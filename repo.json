@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "rubixxfreeze",
+    "Name": "CraftPilot",
+    "InternalName": "CraftPilot",
+    "AssemblyVersion": "0.3.11.0",
+    "Description": "Controller over GatherBuddy Reborn's Automation IPC (Vulcan + AutoGather) and Lifestream. Inn-only crafting. UI theme adapted from Artisan (BSD-3-Clause).",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/rubixxfreeze/CraftPilot",
+    "Tags": [
+      "crafting",
+      "gathering"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Pick an item and a quantity; CraftPilot gathers, goes to the inn and crafts it with Vulcan.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/rubixxfreeze/CraftPilot/releases/download/v0.3.11.0/CraftPilot.zip",
+    "DownloadLinkUpdate": "https://github.com/rubixxfreeze/CraftPilot/releases/download/v0.3.11.0/CraftPilot.zip",
+    "DownloadLinkTesting": "https://github.com/rubixxfreeze/CraftPilot/releases/download/v0.3.11.0/CraftPilot.zip",
+    "LastUpdate": 1798673858,
+    "DownloadCount": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
